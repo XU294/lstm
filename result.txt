@@ -1,0 +1,26 @@
+C:\Users\31687\Desktop\数据v2>C:\Users\31687\AppData\Local\Programs\Python\Python313\python.exe c:/Users/31687/Desktop/数据v2/lstm_grid_forecast.py
+Using device: cuda
+tensor shape = (21858, 1505, 5)
+time_features shape = (21858, 8)
+train_end = 17522, val_end = 19690, total_steps = 21858
+n_grids = 1505, n_types = 5
+input_dim = 1513, output_dim = 1505
+train samples = 17342
+val samples   = 2168
+test samples  = 2168
+Epoch 01 | train_loss=0.020897 | val_loss=0.021509 | val_MAE=0.072661 | val_RMSE=0.243378
+Epoch 02 | train_loss=0.020459 | val_loss=0.021478 | val_MAE=0.072386 | val_RMSE=0.242975
+Epoch 03 | train_loss=0.020437 | val_loss=0.021467 | val_MAE=0.073450 | val_RMSE=0.242271
+Epoch 04 | train_loss=0.020416 | val_loss=0.021459 | val_MAE=0.073581 | val_RMSE=0.241947
+Epoch 05 | train_loss=0.020410 | val_loss=0.021458 | val_MAE=0.073315 | val_RMSE=0.242423
+Epoch 06 | train_loss=0.020404 | val_loss=0.021437 | val_MAE=0.072921 | val_RMSE=0.242738
+Epoch 07 | train_loss=0.020399 | val_loss=0.021435 | val_MAE=0.073363 | val_RMSE=0.242345
+Early stopping triggered.
+
+===== Final Results =====
+Validation MAE  : 0.072386
+Validation RMSE : 0.242975
+Test MAE        : 0.068607
+Test RMSE       : 0.233920
+Best model saved to: best_lstm_grid_total.pt
+Predictions saved to: lstm_preds/
